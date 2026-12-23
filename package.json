@@ -1,0 +1,12 @@
+{
+  "name": "verified-by",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build-badges.mjs && node scripts/build-reports.mjs",
+    "test": "node --test"
+  }
+}

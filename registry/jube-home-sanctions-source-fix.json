@@ -1,0 +1,16 @@
+{
+  "id": "jube-home-sanctions-source-fix",
+  "subject": {
+    "repo": "jube-home/aml-fraud-transaction-monitoring",
+    "claim": "The retired UK sanctions-list source (OFSI's ConList.csv, returning HTTP 409) was replaced with a working URL, and the fix was merged."
+  },
+  "verdict": "verified",
+  "checked_by": "holistis",
+  "checked_at": "2026-12-22",
+  "evidence": [
+    { "label": "Our report (issue #201)", "url": "https://github.com/jube-home/aml-fraud-transaction-monitoring/issues/201" },
+    { "label": "Merge commit f2a94c83", "url": "https://github.com/jube-home/aml-fraud-transaction-monitoring/commit/f2a94c83930abd15b18a1e2fa76d9bbe2dc9f13c" }
+  ],
+  "method": "We reported the dead sanctions-list URL ourselves. We then independently confirmed the maintainer's replacement URL actually appears in the merged source file (Jube.Migrations/Branches/VueVapor/Helpers/SanctionData.cs) and that the merge commit is real.",
+  "scope_note": "This confirms only that this one fix is real and merged. It says nothing about the rest of the project."
+}
