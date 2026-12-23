@@ -18,4 +18,4 @@ We read universal_pqc_armor_core.py ourselves and called the live /api/sfumato/p
 
 ## Scope
 
-The technique holds; this verdict covers the code and the live response only. The project's own naming ("Homo Universalis", "Sfumato", "13 Living Folios") reads as AI-generated filler on first read, which is why this is 'with caveats' rather than a plain 'verified'. A later, more elaborate claim from the same author (a new repository, specific line-number mappings) is not covered here and has not been independently checked.
+The technique holds; this verdict covers the code and the live response only. The project's own naming ("Homo Universalis", "Sfumato", "13 Living Folios") reads as AI-generated filler on first read, which is why this is 'with caveats' rather than a plain 'verified'. A later, more elaborate claim from the same author (a new repository, specific line-number mappings) is covered separately in viveka-web-cross-verifier-mapping, not here.
