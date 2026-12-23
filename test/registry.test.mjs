@@ -45,8 +45,14 @@ test("the jube-home entry is verified and cites the real merge commit", () => {
   assert.ok(entry.evidence.some((e) => e.url.includes("f2a94c83930abd15b18a1e2fa76d9bbe2dc9f13c")));
 });
 
-test("the Cheliot entry is verified-with-caveats and explicitly excludes his second, unverified claim", () => {
+test("the Cheliot entry is verified-with-caveats and points his second claim to its own entry", () => {
   const entry = JSON.parse(readFileSync(join(DEFAULT_REGISTRY_DIR, "homouniversalis-pqc-armor-core.json"), "utf8"));
   assert.equal(entry.verdict, "verified-with-caveats");
-  assert.match(entry.scope_note, /not been independently checked/);
+  assert.match(entry.scope_note, /viveka-web-cross-verifier-mapping/);
+});
+
+test("the Viveka_Web cross-verifier mapping is verified against the pinned commit", () => {
+  const entry = JSON.parse(readFileSync(join(DEFAULT_REGISTRY_DIR, "viveka-web-cross-verifier-mapping.json"), "utf8"));
+  assert.equal(entry.verdict, "verified");
+  assert.ok(entry.evidence.some((e) => e.url.includes("7794e95e2bf7eae11d3e29ee336f66bb92e15e9e")));
 });
